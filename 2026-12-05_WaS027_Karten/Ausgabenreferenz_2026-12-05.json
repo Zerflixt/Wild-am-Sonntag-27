@@ -1,0 +1,575 @@
+{
+  "kartenstudioVersion": "1.44",
+  "spieler": [
+    {
+      "id": "157ac7ec-a287-4c8f-9841-03c03178d02a",
+      "nameHistorisch": "Mimi95",
+      "seAbsolut": 38,
+      "seSteigerungLetzteAusgabe": 17,
+      "ptSummeLetzteAusgabe": 24,
+      "epSummeLetzteAusgabe": 25138,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": true,
+        "steigerung": true,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Mimi95.png"
+    },
+    {
+      "id": "1f02f82b-6cb3-49bd-86d9-672dc382bed3",
+      "nameHistorisch": "Ostara",
+      "seAbsolut": 0,
+      "seSteigerungLetzteAusgabe": null,
+      "ptSummeLetzteAusgabe": 0,
+      "epSummeLetzteAusgabe": 171,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": true
+      },
+      "dateiname": "2026-12-05_WaS027_Ostara.png"
+    },
+    {
+      "id": "2f95eae1-e2db-48c2-8d3b-f96db4fb7729",
+      "nameHistorisch": "Anna-Nas",
+      "seAbsolut": 368,
+      "seSteigerungLetzteAusgabe": 13,
+      "ptSummeLetzteAusgabe": 28,
+      "epSummeLetzteAusgabe": 17319,
+      "orden": {
+        "mega": true,
+        "ratefuchs": true,
+        "resilienz": true,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Anna-Nas.png"
+    },
+    {
+      "id": "369c9989-275b-40e2-a089-967362fe14cd",
+      "nameHistorisch": "Flusenkopp",
+      "seAbsolut": 222,
+      "seSteigerungLetzteAusgabe": 17,
+      "ptSummeLetzteAusgabe": 28,
+      "epSummeLetzteAusgabe": 25961,
+      "orden": {
+        "mega": true,
+        "ratefuchs": true,
+        "resilienz": true,
+        "steigerung": true,
+        "epChampion": true
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Flusenkopp.png"
+    },
+    {
+      "id": "3724969d-1abb-49a2-a2ee-c32afc04aa6f",
+      "nameHistorisch": "Zerflixt",
+      "seAbsolut": 377,
+      "seSteigerungLetzteAusgabe": 12,
+      "ptSummeLetzteAusgabe": 26,
+      "epSummeLetzteAusgabe": 19038,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": true,
+        "steigerung": true,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Zerflixt.png"
+    },
+    {
+      "id": "3a5ff05e-4515-4982-b104-45cf1f810e56",
+      "nameHistorisch": "Austriangirl",
+      "seAbsolut": 7,
+      "seSteigerungLetzteAusgabe": 2,
+      "ptSummeLetzteAusgabe": 0,
+      "epSummeLetzteAusgabe": 1691,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Austriangirl.png"
+    },
+    {
+      "id": "3ab5f69d-5d4d-49fe-894e-3189066ae484",
+      "nameHistorisch": "Fireball78",
+      "seAbsolut": 12,
+      "seSteigerungLetzteAusgabe": 5,
+      "ptSummeLetzteAusgabe": 25,
+      "epSummeLetzteAusgabe": 6637,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Fireball78.png"
+    },
+    {
+      "id": "42ce51e7-e459-4966-91bc-23f9f55daa29",
+      "nameHistorisch": "Hekieheky Phatang",
+      "seAbsolut": 15,
+      "seSteigerungLetzteAusgabe": 1,
+      "ptSummeLetzteAusgabe": 23,
+      "epSummeLetzteAusgabe": 10867,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": true,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Hekieheky Phatang.png"
+    },
+    {
+      "id": "47968a91-b62b-4e43-9424-0eeaeec292bc",
+      "nameHistorisch": "binesch",
+      "seAbsolut": 19,
+      "seSteigerungLetzteAusgabe": 0,
+      "ptSummeLetzteAusgabe": 3,
+      "epSummeLetzteAusgabe": 3277,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_binesch.png"
+    },
+    {
+      "id": "6758f3a4-67a3-4dd7-9313-4cbe6885be77",
+      "nameHistorisch": "_Da_Vinci_",
+      "seAbsolut": 29,
+      "seSteigerungLetzteAusgabe": 0,
+      "ptSummeLetzteAusgabe": 2,
+      "epSummeLetzteAusgabe": 4538,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027__Da_Vinci_.png"
+    },
+    {
+      "id": "6bae49dd-a971-400d-bacb-62594931c6e2",
+      "nameHistorisch": "Jacqueline",
+      "seAbsolut": 146,
+      "seSteigerungLetzteAusgabe": 0,
+      "ptSummeLetzteAusgabe": 5,
+      "epSummeLetzteAusgabe": 1488,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Jacqueline.png"
+    },
+    {
+      "id": "6d51e91e-3043-468a-883e-dae0b0f6beca",
+      "nameHistorisch": "Alexander",
+      "seAbsolut": 6,
+      "seSteigerungLetzteAusgabe": 1,
+      "ptSummeLetzteAusgabe": 18,
+      "epSummeLetzteAusgabe": 6014,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": true,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Alexander.png"
+    },
+    {
+      "id": "7565e068-7850-4b6d-9930-3d7a8f4628d6",
+      "nameHistorisch": "Stephie",
+      "seAbsolut": 208,
+      "seSteigerungLetzteAusgabe": 12,
+      "ptSummeLetzteAusgabe": 27,
+      "epSummeLetzteAusgabe": 15879,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Stephie.png"
+    },
+    {
+      "id": "76fc006c-b969-49ba-9444-bd0703b2079b",
+      "nameHistorisch": "HOODWATCHER",
+      "seAbsolut": 221,
+      "seSteigerungLetzteAusgabe": 11,
+      "ptSummeLetzteAusgabe": 21,
+      "epSummeLetzteAusgabe": 18732,
+      "orden": {
+        "mega": false,
+        "ratefuchs": true,
+        "resilienz": true,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_HOODWATCHER.png"
+    },
+    {
+      "id": "85e1644b-d678-4c24-90a7-a19264d3bc58",
+      "nameHistorisch": "roseandkey19",
+      "seAbsolut": 55,
+      "seSteigerungLetzteAusgabe": 1,
+      "ptSummeLetzteAusgabe": 0,
+      "epSummeLetzteAusgabe": 3745,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_roseandkey19.png"
+    },
+    {
+      "id": "89779acd-dc61-46d2-a54f-80fb42748fca",
+      "nameHistorisch": "Aura_Dastler Tv",
+      "seAbsolut": 45,
+      "seSteigerungLetzteAusgabe": 2,
+      "ptSummeLetzteAusgabe": 0,
+      "epSummeLetzteAusgabe": 4443,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Aura_Dastler Tv.png"
+    },
+    {
+      "id": "9d3ebf92-abe8-477d-821c-17eef231b3d6",
+      "nameHistorisch": "alicelae",
+      "seAbsolut": 0,
+      "seSteigerungLetzteAusgabe": null,
+      "ptSummeLetzteAusgabe": 0,
+      "epSummeLetzteAusgabe": 0,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": true
+      },
+      "dateiname": "2026-12-05_WaS027_alicelae.png"
+    },
+    {
+      "id": "9fc588e4-cfaf-4e16-9ce0-2ff8a13d78f8",
+      "nameHistorisch": "maju668",
+      "seAbsolut": 12,
+      "seSteigerungLetzteAusgabe": 2,
+      "ptSummeLetzteAusgabe": 1,
+      "epSummeLetzteAusgabe": 2515,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": true,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_maju668.png"
+    },
+    {
+      "id": "a9b7d32d-231c-4505-be34-828a2134fa4b",
+      "nameHistorisch": "Adleia",
+      "seAbsolut": 141,
+      "seSteigerungLetzteAusgabe": null,
+      "ptSummeLetzteAusgabe": 2,
+      "epSummeLetzteAusgabe": 2306,
+      "orden": {
+        "mega": false,
+        "ratefuchs": true,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": true
+      },
+      "dateiname": "2026-12-05_WaS027_Adleia.png"
+    },
+    {
+      "id": "ad8b98c4-3bc8-4212-81d3-3feeb817051a",
+      "nameHistorisch": "Julerys",
+      "seAbsolut": 0,
+      "seSteigerungLetzteAusgabe": null,
+      "ptSummeLetzteAusgabe": 0,
+      "epSummeLetzteAusgabe": 6455,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Julerys.png"
+    },
+    {
+      "id": "b2107b32-cd34-4a2b-9ff8-f3cc78f1bc4c",
+      "nameHistorisch": "Solovej der Rastlose",
+      "seAbsolut": 37,
+      "seSteigerungLetzteAusgabe": 1,
+      "ptSummeLetzteAusgabe": 16,
+      "epSummeLetzteAusgabe": 5769,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Solovej der Rastlose.png"
+    },
+    {
+      "id": "b5054cd7-ff52-4e93-89f3-6f91e27cd04b",
+      "nameHistorisch": "Iris",
+      "seAbsolut": 64,
+      "seSteigerungLetzteAusgabe": 2,
+      "ptSummeLetzteAusgabe": 11,
+      "epSummeLetzteAusgabe": 2297,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Iris.png"
+    },
+    {
+      "id": "b8159701-ae32-4165-b60c-5540cce192c4",
+      "nameHistorisch": "Warloktron",
+      "seAbsolut": 218,
+      "seSteigerungLetzteAusgabe": 8,
+      "ptSummeLetzteAusgabe": 19,
+      "epSummeLetzteAusgabe": 8195,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Warloktron.png"
+    },
+    {
+      "id": "c30d1d51-a6e0-4c53-a3b4-5947c0cdccb9",
+      "nameHistorisch": "Vava",
+      "seAbsolut": 6,
+      "seSteigerungLetzteAusgabe": 0,
+      "ptSummeLetzteAusgabe": 1,
+      "epSummeLetzteAusgabe": 682,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Vava.png"
+    },
+    {
+      "id": "c7d2bb98-76f1-4562-9ba4-3fc101fa4f6b",
+      "nameHistorisch": "Einsal",
+      "seAbsolut": 50,
+      "seSteigerungLetzteAusgabe": 0,
+      "ptSummeLetzteAusgabe": 2,
+      "epSummeLetzteAusgabe": 16,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Einsal.png"
+    },
+    {
+      "id": "cdfffcdf-a4e5-4caa-b600-2b0339a4e3eb",
+      "nameHistorisch": "Yasue",
+      "seAbsolut": 94,
+      "seSteigerungLetzteAusgabe": 4,
+      "ptSummeLetzteAusgabe": 22,
+      "epSummeLetzteAusgabe": 5889,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Yasue.png"
+    },
+    {
+      "id": "d0c4b910-8891-4b07-a4c4-f3d01d614cfd",
+      "nameHistorisch": "LittleFox",
+      "seAbsolut": 40,
+      "seSteigerungLetzteAusgabe": 9,
+      "ptSummeLetzteAusgabe": 18,
+      "epSummeLetzteAusgabe": 18171,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": true,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_LittleFox.png"
+    },
+    {
+      "id": "e511a3fb-149c-4f82-a9b9-f67bc8aaf7f1",
+      "nameHistorisch": "Haferkeks187",
+      "seAbsolut": 0,
+      "seSteigerungLetzteAusgabe": null,
+      "ptSummeLetzteAusgabe": 1,
+      "epSummeLetzteAusgabe": 4047,
+      "orden": {
+        "mega": false,
+        "ratefuchs": true,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": true
+      },
+      "dateiname": "2026-12-05_WaS027_Haferkeks187.png"
+    },
+    {
+      "id": "ea7d6f50-c170-4ab7-844d-674d1accdce8",
+      "nameHistorisch": "Herzblut",
+      "seAbsolut": 0,
+      "seSteigerungLetzteAusgabe": null,
+      "ptSummeLetzteAusgabe": 13,
+      "epSummeLetzteAusgabe": 4365,
+      "orden": {
+        "mega": false,
+        "ratefuchs": true,
+        "resilienz": false,
+        "steigerung": false,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": true
+      },
+      "dateiname": "2026-12-05_WaS027_Herzblut.png"
+    },
+    {
+      "id": "eef709a8-3d8e-4faf-ba6a-92daff9e3759",
+      "nameHistorisch": "Habit Man",
+      "seAbsolut": 12,
+      "seSteigerungLetzteAusgabe": 0,
+      "ptSummeLetzteAusgabe": 0,
+      "epSummeLetzteAusgabe": 3979,
+      "orden": {
+        "mega": false,
+        "ratefuchs": false,
+        "resilienz": false,
+        "steigerung": true,
+        "epChampion": false
+      },
+      "medaillen": {
+        "neuesMitglied": false
+      },
+      "dateiname": "2026-12-05_WaS027_Habit Man.png"
+    }
+  ]
+}
